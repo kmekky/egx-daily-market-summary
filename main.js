@@ -13829,6 +13829,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { n: 4, ar: "\u0627\u0644\u062D\u062F\u064A\u062F \u0648\u0627\u0644\u0635\u0644\u0628 \u0627\u0644\u0645\u0635\u0631\u064A\u0629", en: "Egyptian Iron & Steel", fr: "Egyptian Iron & Steel", chart: { ar: "\u0627\u0644\u062D\u062F\u064A\u062F \u0648\u0627\u0644\u0635\u0644\u0628", en: "Iron & Steel", fr: "Iron & Steel" }, price: "25.26", chg: "+4.99%", pct: 4.99 },
     { n: 5, ar: "\u0627\u0644\u0635\u0646\u0627\u0639\u0627\u062A \u0627\u0644\u0643\u064A\u0645\u0627\u0648\u064A\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 - \u0643\u064A\u0645\u0627", en: "Egyptian Chemical Industries (Kima)", fr: "Egyptian Chemical Industries (Kima)", chart: { ar: "\u0643\u064A\u0645\u0627", en: "Kima", fr: "Kima" }, price: "10.56", chg: "+4.14%", pct: 4.14 }
   ];
+  var losers = [
+    { n: 1, ar: "\u0643\u0631\u0633\u062A\u0645\u0627\u0631\u0643 \u0644\u0644\u0645\u0642\u0627\u0648\u0644\u0627\u062A \u0648\u0627\u0644\u062A\u0637\u0648\u064A\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064A", en: "Creast Mark for Contracting & Real Estate Development", fr: "Creast Mark for Contracting & Real Estate Development", chart: { ar: "\u0643\u0631\u0633\u062A\u0645\u0627\u0631\u0643", en: "Creast Mark", fr: "Creast Mark" }, price: "0.99", chg: "-13.91%", pct: -13.91 },
+    { n: 2, ar: "\u062C\u0648\u0644\u062F\u0646 \u062A\u0643\u0633 \u0644\u0644\u0623\u0635\u0648\u0627\u0641", en: "Golden Textiles & Clothes Wool", fr: "Golden Textiles & Clothes Wool", chart: { ar: "\u062C\u0648\u0644\u062F\u0646 \u062A\u0643\u0633", en: "Golden Textiles", fr: "Golden Textiles" }, price: "112.36", chg: "-6.37%", pct: -6.37 },
+    { n: 3, ar: "\u0627\u0644\u0642\u0646\u0627\u0629 \u0644\u0644\u062A\u0648\u0643\u064A\u0644\u0627\u062A \u0627\u0644\u0645\u0644\u0627\u062D\u064A\u0629", en: "Canal Shipping Agencies", fr: "Canal Shipping Agencies", chart: { ar: "\u0627\u0644\u0642\u0646\u0627\u0629 \u0644\u0644\u062A\u0648\u0643\u064A\u0644\u0627\u062A", en: "Canal Shipping", fr: "Canal Shipping" }, price: "36.30", chg: "-6.30%", pct: -6.3 },
+    { n: 4, ar: "\u0627\u0644\u0623\u0644\u0648\u0645\u0646\u064A\u0648\u0645 \u0627\u0644\u0639\u0631\u0628\u064A\u0629", en: "Arab Aluminum", fr: "Arab Aluminum", chart: { ar: "\u0627\u0644\u0623\u0644\u0648\u0645\u0646\u064A\u0648\u0645 \u0627\u0644\u0639\u0631\u0628\u064A\u0629", en: "Arab Aluminum", fr: "Arab Aluminum" }, price: "19.83", chg: "-4.66%", pct: -4.66 },
+    { n: 5, ar: "\u0643\u0641\u0631 \u0627\u0644\u0632\u064A\u0627\u062A \u0644\u0644\u0645\u0628\u064A\u062F\u0627\u062A \u0648\u0627\u0644\u0643\u064A\u0645\u0627\u0648\u064A\u0627\u062A", en: "Kafr El Zayat Pesticides", fr: "Kafr El Zayat Pesticides", chart: { ar: "\u0643\u0641\u0631 \u0627\u0644\u0632\u064A\u0627\u062A", en: "Kafr El Zayat", fr: "Kafr El Zayat" }, price: "10.90", chg: "-4.47%", pct: -4.47 }
+  ];
   var breadth = { up: 58, down: 145, flat: 18 };
   var total = breadth.up + breadth.down + breadth.flat;
   var pct = (v) => Math.round(v / total * 1e3) / 10;
@@ -13884,6 +13891,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       gain: "\u0627\u0644\u0623\u0643\u062B\u0631 \u0627\u0631\u062A\u0641\u0627\u0639\u0627\u064B",
       unit: "\u062C\u0646\u064A\u0647",
       gainChart: "\u0646\u0633\u0628\u0629 \u0627\u0644\u0627\u0631\u062A\u0641\u0627\u0639 \u0628\u0627\u0644\u0645\u0626\u0629",
+      loss: "\u0627\u0644\u0623\u0643\u062B\u0631 \u0627\u0646\u062E\u0641\u0627\u0636\u0627\u064B",
+      lossChart: "\u0646\u0633\u0628\u0629 \u0627\u0644\u0627\u0646\u062E\u0641\u0627\u0636 \u0628\u0627\u0644\u0645\u0626\u0629",
       haltTitle: "\u062A\u0648\u0642\u0641 \u0645\u0624\u0642\u062A \u0639\u0646 \u0627\u0644\u062A\u062F\u0627\u0648\u0644",
       halt: "\u0623\u0641\u0627\u062F\u062A \u0627\u0644\u0635\u062D\u0627\u0641\u0629 (\u0643\u0627\u064A\u0631\u0648 24) \u0628\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u062A\u062F\u0627\u0648\u0644 10 \u062F\u0642\u0627\u0626\u0642 \u062E\u0644\u0627\u0644 \u0627\u0644\u062C\u0644\u0633\u0629 \u0639\u0644\u0649 6 \u0623\u0633\u0647\u0645 \u0644\u062A\u062C\u0627\u0648\u0632\u0647\u0627 \u0627\u0644\u062D\u062F\u0648\u062F \u0627\u0644\u0633\u0639\u0631\u064A\u0629: \u0645\u0648\u0628\u0643\u0648\u060C \u0643\u0631\u0633\u062A\u0645\u0627\u0631\u0643\u060C \u0641\u0631\u062A\u064A\u0643\u0627\u060C \u0627\u0644\u062F\u0648\u0644\u064A\u0629 \u0644\u0644\u0623\u0633\u0645\u062F\u0629 \u0648\u0627\u0644\u0643\u064A\u0645\u0627\u0648\u064A\u0627\u062A\u060C \u0647\u064A\u0628\u0643\u0648\u060C \u0627\u0644\u0642\u0646\u0627\u0629 \u0644\u0644\u062A\u0648\u0643\u064A\u0644\u0627\u062A \u0627\u0644\u0645\u0644\u0627\u062D\u064A\u0629. \u062A\u0642\u0631\u064A\u0631 \u0635\u062D\u0641\u064A \u0648\u0644\u064A\u0633 \u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629.",
       flows: "\u062A\u062F\u0641\u0642\u0627\u062A \u0627\u0644\u0645\u0633\u062A\u062B\u0645\u0631\u064A\u0646 \u063A\u064A\u0631 \u0645\u062F\u0631\u062C\u0629. \u0645\u0624\u0634\u0631\u0627\u062A \u0625\u064A\u062C\u064A \u0625\u0643\u0633 35 \u0648\u0627\u0644\u0634\u0631\u064A\u0639\u0629 \u0648\u062A\u0645\u064A\u0632 \u063A\u064A\u0631 \u0645\u0639\u0631\u0648\u0636\u0629 \u0627\u0644\u064A\u0648\u0645 \u0644\u0639\u062F\u0645 \u062A\u0623\u0643\u064A\u062F \u0625\u063A\u0644\u0627\u0642\u0647\u0627.",
@@ -13935,6 +13944,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       gain: "Top gainers",
       unit: "EGP",
       gainChart: "Gain, %",
+      loss: "Top losers",
+      lossChart: "Loss, %",
       haltTitle: "Trading halts",
       halt: "Press (Cairo 24) reported 10-minute intraday halts on 6 stocks for hitting price limits: Mopco, Creast Mark, Fertica, International Fertilizers and Chemicals, Hebco and Canal Shipping Agencies. Press report, not from the EGX site.",
       flows: "Investor flows are left out. EGX35-LV, Shariah and Tamayoz are not shown today: no confirmed close yet.",
@@ -13986,6 +13997,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       gain: "Plus fortes hausses",
       unit: "EGP",
       gainChart: "Hausse, %",
+      loss: "Plus fortes baisses",
+      lossChart: "Baisse, %",
       haltTitle: "Suspensions de cotation",
       halt: "La presse (Cairo 24) a signal\xE9 en s\xE9ance des suspensions de 10 minutes sur 6 valeurs ayant atteint les limites de prix : Mopco, Creast Mark, Fertica, International Fertilizers and Chemicals, Hebco et Canal Shipping Agencies. Information de presse, pas du site de l\u2019EGX.",
       flows: "Les flux des investisseurs ne figurent pas. EGX35-LV, Charia et Tamayoz ne sont pas affich\xE9s aujourd\u2019hui : cl\xF4ture non confirm\xE9e.",
@@ -14029,6 +14042,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       value: g.pct,
       valueLabel: fmtPct(g.pct),
       tone: "up"
+    }));
+    const lossBars = losers.map((g) => ({
+      label: g.chart[lang],
+      value: g.pct,
+      valueLabel: fmtPct(g.pct),
+      tone: "down"
     }));
     const breadthBars = [
       { label: t.parts[0], value: breadth.up, valueLabel: fmtNum(breadth.up), note: fmtPctAxis(pct(breadth.up)), tone: "up" },
@@ -14285,7 +14304,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Vo, { label: "", heading: t.gain, children: [
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ho, { children: gainers.map((g) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Bo, { number: g.n, name: name(g), value: g.chg, valueKnown: true, detail: `${g.price} ${t.unit}` }, g.n)) }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ChartPanel, { title: t.gainChart, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(HBars, { rows: gainBars, dir: t.dir, tickFmt: fmtPctAxis }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ChartPanel, { title: t.gainChart, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(HBars, { rows: gainBars, dir: t.dir, tickFmt: fmtPctAxis }) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Vo, { label: "", heading: t.loss, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ho, { children: losers.map((g) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Bo, { number: g.n, name: name(g), value: g.chg, valueKnown: true, detail: `${g.price} ${t.unit}` }, g.n)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ChartPanel, { title: t.lossChart, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(HBars, { rows: lossBars, dir: t.dir, tickFmt: fmtPctAxis }) }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Go, { title: t.haltTitle, tone: "warning", children: t.halt })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(qo, { children: t.flows }),
