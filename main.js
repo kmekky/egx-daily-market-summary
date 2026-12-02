@@ -12506,7 +12506,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { date: "2026-11-26", egx30: 50311.78, egx30Chg: -0.45, egx70: 16886.22, egx70Chg: 0, egx100: 22679.37, egx100Chg: 0.08, mcapBn: 3960.117, turnoverBn: 6.581, trades: 157301, up: null, down: null, flat: null, sources: [{ label: "Daily8 / See", href: "https://www.daily8.com/en/article/d8_bb7f03fdfdc4665fbe2f6fdfb7334305095feb919bcb4de8dc48c38754c5c690" }, { label: "Al Masdar (market cap)", href: "https://www.almasdar.com/176454" }] },
     { date: "2026-11-29", egx30: 50747, egx30Chg: 0.87, egx70: 17364, egx70Chg: 2.83, egx100: 23188, egx100Chg: 2.24, mcapBn: 3998, turnoverBn: 5.8, trades: 159e3, up: 176, down: 29, flat: 16, sources: [{ label: "Amwal Al Ghad", href: "https://en.amwalalghad.com/egx-closes-in-green-area-on-29-november/" }, { label: "See News", href: "https://see.news/egyptian-stock-market-closes-higher-across-all-indices-as-egx30-gains-087" }], note: "Rounded press figures." },
     { date: "2026-11-30", egx30: 51151.77, egx30Chg: 0.8, egx70: 17718.72, egx70Chg: 2.04, egx100: 23594.03, egx100Chg: 1.75, mcapBn: 4117.011, turnoverBn: 9.755, trades: 213096, up: 161, down: 46, flat: 13, sources: [{ label: "Masr Al Yom", href: "https://www.masralyoum.net/9506014" }, { label: "Al Masdar", href: "https://www.almasdar.com/176556" }], note: "Turnover and trades per Masr Al Yom (press). The EGX Stocks row of 17.94 bn included off-market deals." },
-    { date: "2026-12-01", egx30: 51439.54, egx30Chg: 0.56, egx70: 17767.14, egx70Chg: 0.27, egx100: 23666.4, egx100Chg: 0.31, mcapBn: 4135.188, turnoverBn: 10.36, trades: 220848, up: 106, down: 101, flat: 15, sources: [{ label: "EGX market summary", href: "https://www.egx.com.eg/en/MarketSummry.aspx" }, { label: "Al Masdar", href: "https://www.almasdar.com/176605" }], note: "Turnover is the EGX Listed stocks row. With off-market deals the Stocks row is EGP 19.77 bn." }
+    { date: "2026-12-01", egx30: 51439.54, egx30Chg: 0.56, egx70: 17767.14, egx70Chg: 0.27, egx100: 23666.4, egx100Chg: 0.31, mcapBn: 4135.188, turnoverBn: 10.36, trades: 220848, up: 106, down: 101, flat: 15, sources: [{ label: "EGX market summary", href: "https://www.egx.com.eg/en/MarketSummry.aspx" }, { label: "Al Masdar", href: "https://www.almasdar.com/176605" }], note: "Turnover is the EGX Listed stocks row. With off-market deals the Stocks row is EGP 19.77 bn." },
+    { date: "2026-12-02", egx30: 51108.51, egx30Chg: -0.64, egx70: 17587.43, egx70Chg: -1.01, egx100: 23464.47, egx100Chg: -0.85, mcapBn: 4171.981, turnoverBn: 9.109, trades: 214697, up: 58, down: 145, flat: 18, sources: [{ label: "EGX market summary", href: "https://www.egx.com.eg/en/MarketSummry.aspx" }, { label: "Al Masdar", href: "https://www.almasdar.com/176654" }], note: "Turnover is the EGX Listed stocks row, not press-confirmed." }
   ];
 
   // src/ohlc.ts
@@ -12602,7 +12603,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { date: "2026-11-26", o: 50538.66, h: 50599.57, l: 50068.13, c: 50311.78 },
     { date: "2026-11-29", o: 50311.78, h: 50878.95, l: 50322.85, c: 50747 },
     { date: "2026-11-30", o: 50747, h: 51530.22, l: 50811.38, c: 51151.77 },
-    { date: "2026-12-01", o: 51151.77, h: 51696.69, l: 51092.71, c: 51439.54 }
+    { date: "2026-12-01", o: 51151.77, h: 51696.69, l: 51092.71, c: 51439.54 },
+    { date: "2026-12-02", o: 51439.54, h: 51600.36, l: 51083.33, c: 51108.51 }
   ];
   var egx70Bars = [
     { date: "2026-08-02", o: 18233.32, h: 19034.28, l: 18444.08, c: 19034.28 },
@@ -12690,7 +12692,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { date: "2026-11-26", o: 16886.71, h: 16920.63, l: 16770.54, c: 16886.22 },
     { date: "2026-11-29", o: 16886.22, h: 17364.36, l: 16896.2, c: 17364.36 },
     { date: "2026-11-30", o: 17364.36, h: 17718.72, l: 17395.84, c: 17718.72 },
-    { date: "2026-12-01", o: 17718.72, h: 17817.56, l: 17709.51, c: 17767.14 }
+    { date: "2026-12-01", o: 17718.72, h: 17817.56, l: 17709.51, c: 17767.14 },
+    { date: "2026-12-02", o: 17767.14, h: 17790.43, l: 17553.87, c: 17587.43 }
   ];
 
   // src/volume.ts
@@ -12780,7 +12783,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { date: "2026-11-26", v: 159227248 },
     { date: "2026-11-29", v: 153083424 },
     { date: "2026-11-30", v: 390125440 },
-    { date: "2026-12-01", v: 254998384 }
+    { date: "2026-12-01", v: 254998384 },
+    { date: "2026-12-02", v: 233197312 }
   ];
 
   // src/backfill.ts
@@ -13812,20 +13816,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/App.tsx
   var import_jsx_runtime29 = __toESM(require_jsx_runtime());
-  var asOf = { ar: "\u0627\u0644\u062B\u0644\u0627\u062B\u0627\u0621 1 \u062F\u064A\u0633\u0645\u0628\u0631 2026", en: "Tue 1 Dec 2026", fr: "mar. 1 d\xE9c. 2026" };
+  var asOf = { ar: "\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621 2 \u062F\u064A\u0633\u0645\u0628\u0631 2026", en: "Wed 2 Dec 2026", fr: "mer. 2 d\xE9c. 2026" };
   var indices = [
-    { n: 1, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30", en: "EGX30", fr: "EGX30", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30", en: "EGX30", fr: "EGX30" }, value: "51,439.54", chg: "+0.56%", pct: 0.56 },
-    { n: 2, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 70 \u0645\u062A\u0633\u0627\u0648\u064A \u0627\u0644\u0623\u0648\u0632\u0627\u0646", en: "EGX70 EW", fr: "EGX70 EW", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 70", en: "EGX70 EW", fr: "EGX70 EW" }, value: "17,767.14", chg: "+0.27%", pct: 0.27 },
-    { n: 3, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 100 \u0645\u062A\u0633\u0627\u0648\u064A \u0627\u0644\u0623\u0648\u0632\u0627\u0646", en: "EGX100 EW", fr: "EGX100 EW", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 100", en: "EGX100 EW", fr: "EGX100 EW" }, value: "23,666.40", chg: "+0.31%", pct: 0.31 }
+    { n: 1, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30", en: "EGX30", fr: "EGX30", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30", en: "EGX30", fr: "EGX30" }, value: "51,108.51", chg: "-0.64%", pct: -0.64 },
+    { n: 2, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 70 \u0645\u062A\u0633\u0627\u0648\u064A \u0627\u0644\u0623\u0648\u0632\u0627\u0646", en: "EGX70 EW", fr: "EGX70 EW", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 70", en: "EGX70 EW", fr: "EGX70 EW" }, value: "17,587.43", chg: "-1.01%", pct: -1.01 },
+    { n: 3, ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 100 \u0645\u062A\u0633\u0627\u0648\u064A \u0627\u0644\u0623\u0648\u0632\u0627\u0646", en: "EGX100 EW", fr: "EGX100 EW", chart: { ar: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 100", en: "EGX100 EW", fr: "EGX100 EW" }, value: "23,464.47", chg: "-0.85%", pct: -0.85 }
   ];
   var gainers = [
-    { n: 1, ar: "\u0634\u0631\u0645 \u062F\u0631\u064A\u0645\u0632 \u0644\u0644\u0627\u0633\u062A\u062B\u0645\u0627\u0631 \u0627\u0644\u0633\u064A\u0627\u062D\u064A", en: "Sharm Dreams Co. for Tourism Investment", fr: "Sharm Dreams Co. for Tourism Investment", chart: { ar: "\u0634\u0631\u0645 \u062F\u0631\u064A\u0645\u0632", en: "Sharm Dreams", fr: "Sharm Dreams" }, price: "95.00", chg: "+13.10%", pct: 13.1 },
-    { n: 2, ar: "\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064A\u0633 \u0644\u062A\u0648\u0637\u064A\u0646 \u0627\u0644\u062A\u0643\u0646\u0648\u0644\u0648\u062C\u064A\u0627", en: "Suez Canal Company for Technology Settling", fr: "Suez Canal Company for Technology Settling", chart: { ar: "\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064A\u0633 \u0644\u0644\u062A\u0643\u0646\u0648\u0644\u0648\u062C\u064A\u0627", en: "Suez Canal Tech", fr: "Suez Canal Tech" }, price: "516.03", chg: "+12.16%", pct: 12.16 },
-    { n: 3, ar: "\u0627\u0644\u0646\u0635\u0631 \u0644\u0644\u0645\u0644\u0627\u0628\u0633 \u0648\u0627\u0644\u0645\u0646\u0633\u0648\u062C\u0627\u062A (\u0643\u0627\u0628\u0648)", en: "El Nasr Clothes & Textiles (Kabo)", fr: "El Nasr Clothes & Textiles (Kabo)", chart: { ar: "\u0627\u0644\u0646\u0635\u0631 \u0644\u0644\u0645\u0644\u0627\u0628\u0633", en: "El Nasr Textiles", fr: "El Nasr Textiles" }, price: "8.21", chg: "+10.20%", pct: 10.2 },
-    { n: 4, ar: "\u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0644\u0644\u0623\u0644\u0648\u0645\u0646\u064A\u0648\u0645", en: "Arab Aluminum", fr: "Arab Aluminum", chart: { ar: "\u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0644\u0644\u0623\u0644\u0648\u0645\u0646\u064A\u0648\u0645", en: "Arab Aluminum", fr: "Arab Aluminum" }, price: "20.80", chg: "+7.05%", pct: 7.05 },
-    { n: 5, ar: "\u0639\u0627\u0645\u0631 \u062C\u0631\u0648\u0628 \u0627\u0644\u0642\u0627\u0628\u0636\u0629", en: "Amer Group Holding", fr: "Amer Group Holding", chart: { ar: "\u0639\u0627\u0645\u0631 \u062C\u0631\u0648\u0628", en: "Amer Group", fr: "Amer Group" }, price: "3.99", chg: "+6.97%", pct: 6.97 }
+    { n: 1, ar: "\u0643\u0648\u0628\u0631 \u0644\u0644\u0627\u0633\u062A\u062B\u0645\u0627\u0631 \u0627\u0644\u062A\u062C\u0627\u0631\u064A \u0648\u0627\u0644\u062A\u0637\u0648\u064A\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064A", en: "Copper for Commercial Investment & Real Estate Development", fr: "Copper for Commercial Investment & Real Estate Development", chart: { ar: "\u0643\u0648\u0628\u0631", en: "Copper", fr: "Copper" }, price: "0.51", chg: "+9.70%", pct: 9.7 },
+    { n: 2, ar: "\u0627\u0644\u0645\u0634\u0631\u0648\u0639\u0627\u062A \u0627\u0644\u0635\u0646\u0627\u0639\u064A\u0629 \u0648\u0627\u0644\u0647\u0646\u062F\u0633\u064A\u0629", en: "Industrial & Engineering Projects", fr: "Industrial & Engineering Projects", chart: { ar: "\u0627\u0644\u0645\u0634\u0631\u0648\u0639\u0627\u062A \u0627\u0644\u0635\u0646\u0627\u0639\u064A\u0629", en: "Industrial & Eng.", fr: "Industrial & Eng." }, price: "0.75", chg: "+6.99%", pct: 6.99 },
+    { n: 3, ar: "\u0645\u0635\u0631 \u0644\u0625\u0646\u062A\u0627\u062C \u0627\u0644\u0623\u0633\u0645\u062F\u0629 - \u0645\u0648\u0628\u0643\u0648", en: "Misr Fertilizers Production (Mopco)", fr: "Misr Fertilizers Production (Mopco)", chart: { ar: "\u0645\u0648\u0628\u0643\u0648", en: "Mopco", fr: "Mopco" }, price: "40.55", chg: "+5.87%", pct: 5.87 },
+    { n: 4, ar: "\u0627\u0644\u062D\u062F\u064A\u062F \u0648\u0627\u0644\u0635\u0644\u0628 \u0627\u0644\u0645\u0635\u0631\u064A\u0629", en: "Egyptian Iron & Steel", fr: "Egyptian Iron & Steel", chart: { ar: "\u0627\u0644\u062D\u062F\u064A\u062F \u0648\u0627\u0644\u0635\u0644\u0628", en: "Iron & Steel", fr: "Iron & Steel" }, price: "25.26", chg: "+4.99%", pct: 4.99 },
+    { n: 5, ar: "\u0627\u0644\u0635\u0646\u0627\u0639\u0627\u062A \u0627\u0644\u0643\u064A\u0645\u0627\u0648\u064A\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 - \u0643\u064A\u0645\u0627", en: "Egyptian Chemical Industries (Kima)", fr: "Egyptian Chemical Industries (Kima)", chart: { ar: "\u0643\u064A\u0645\u0627", en: "Kima", fr: "Kima" }, price: "10.56", chg: "+4.14%", pct: 4.14 }
   ];
-  var breadth = { up: 106, down: 101, flat: 15 };
+  var breadth = { up: 58, down: 145, flat: 18 };
   var total = breadth.up + breadth.down + breadth.flat;
   var pct = (v) => Math.round(v / total * 1e3) / 10;
   var sources = [
@@ -13838,14 +13842,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ar: {
       dir: "rtl",
       title: "\u0645\u0644\u062E\u0635 \u0633\u0648\u0642 \u0627\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0627\u0644\u064A\u0648\u0645\u064A",
-      intro: "\u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0623\u063A\u0644\u0642\u062A \u0645\u0631\u062A\u0641\u0639\u0629\u060C \u0648\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30 \u0639\u0646\u062F 51,439.54 \u0646\u0642\u0637\u0629.",
+      intro: "\u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0623\u063A\u0644\u0642\u062A \u0645\u0646\u062E\u0641\u0636\u0629\u060C \u0648\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30 \u0639\u0646\u062F 51,108.51 \u0646\u0642\u0637\u0629.",
       trend: "\u0627\u0644\u0627\u062A\u062C\u0627\u0647 \u0639\u0628\u0631 \u0627\u0644\u062C\u0644\u0633\u0627\u062A",
       trendSub: "\u0645\u0646 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u062D\u0641\u0648\u0638\u0629 \u064A\u0648\u0645\u064A\u0627\u064B",
       t30: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30 (\u0646\u0642\u0637\u0629)",
       t70: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 70 (\u0646\u0642\u0637\u0629)",
       tcap: "\u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629 (\u0645\u0644\u064A\u0627\u0631 \u062C\u0646\u064A\u0647)",
       tturn: "\u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644 (\u0645\u0644\u064A\u0627\u0631 \u062C\u0646\u064A\u0647)",
-      trendNote: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30 \u064870: \u062C\u0644\u0633\u0627\u062A \u0645\u0646 2 \u0623\u063A\u0633\u0637\u0633 \u0625\u0644\u0649 1 \u062F\u064A\u0633\u0645\u0628\u0631 2026\u060C \u0628\u0627\u0644\u0627\u0641\u062A\u062A\u0627\u062D \u0648\u0623\u0639\u0644\u0649 \u0648\u0623\u062F\u0646\u0649 \u0648\u0625\u063A\u0644\u0627\u0642 \u064A\u0648\u0645\u064A \u0645\u0646 Investing.com\u060C \u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0635\u0641\u062D\u0629 \u0645\u0624\u0634\u0631\u0627\u062A \u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0641\u064A 1 \u062F\u064A\u0633\u0645\u0628\u0631. \u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629 \u0648\u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644: \u062C\u0644\u0633\u0627\u062A 22 \u0625\u0644\u0649 30 \u0646\u0648\u0641\u0645\u0628\u0631 \u0645\u0646 \u062A\u0642\u0627\u0631\u064A\u0631 \u0635\u062D\u0641\u064A\u0629\u060C \u0648\u0641\u064A 1 \u062F\u064A\u0633\u0645\u0628\u0631 \u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629 (\u0627\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0642\u064A\u062F\u0629). \u0627\u0644\u062C\u0644\u0633\u0627\u062A \u0627\u0644\u0646\u0627\u0642\u0635\u0629 \u0645\u0633\u062A\u0628\u0639\u062F\u0629 \u0648\u0644\u0627 \u062A\u0642\u062F\u064E\u0651\u0631.",
+      trendNote: "\u0625\u064A\u062C\u064A \u0625\u0643\u0633 30 \u064870: \u062C\u0644\u0633\u0627\u062A \u0645\u0646 2 \u0623\u063A\u0633\u0637\u0633 \u0625\u0644\u0649 2 \u062F\u064A\u0633\u0645\u0628\u0631 2026\u060C \u0628\u0627\u0644\u0627\u0641\u062A\u062A\u0627\u062D \u0648\u0623\u0639\u0644\u0649 \u0648\u0623\u062F\u0646\u0649 \u0648\u0625\u063A\u0644\u0627\u0642 \u064A\u0648\u0645\u064A \u0645\u0646 Investing.com\u060C \u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0635\u0641\u062D\u0629 \u0645\u0624\u0634\u0631\u0627\u062A \u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0641\u064A 2 \u062F\u064A\u0633\u0645\u0628\u0631. \u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629 \u0648\u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644: \u062C\u0644\u0633\u0627\u062A 22 \u0625\u0644\u0649 30 \u0646\u0648\u0641\u0645\u0628\u0631 \u0645\u0646 \u062A\u0642\u0627\u0631\u064A\u0631 \u0635\u062D\u0641\u064A\u0629\u060C \u0648\u0641\u064A 2 \u062F\u064A\u0633\u0645\u0628\u0631 \u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629 (\u0627\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0642\u064A\u062F\u0629). \u0627\u0644\u062C\u0644\u0633\u0627\u062A \u0627\u0644\u0646\u0627\u0642\u0635\u0629 \u0645\u0633\u062A\u0628\u0639\u062F\u0629 \u0648\u0644\u0627 \u062A\u0642\u062F\u064E\u0651\u0631.",
       langLabel: "\u0627\u0644\u0644\u063A\u0629",
       display: "\u0627\u0644\u0639\u0631\u0636",
       modeLabel: "\u0627\u0644\u0648\u0636\u0639",
@@ -13867,11 +13871,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       indicesChart: "\u0627\u0644\u062A\u063A\u064A\u0631 \u0627\u0644\u064A\u0648\u0645\u064A \u0628\u0627\u0644\u0645\u0626\u0629",
       mkt: "\u062D\u062C\u0645 \u0627\u0644\u062A\u062F\u0627\u0648\u0644",
       tiles: [
-        { label: "\u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629", value: "4.135 \u062A\u0631\u064A\u0644\u064A\u0648\u0646 \u062C\u0646\u064A\u0647" },
-        { label: "\u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644", value: "10.4 \u0645\u0644\u064A\u0627\u0631 \u062C\u0646\u064A\u0647" },
-        { label: "\u0639\u062F\u062F \u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A", value: "221 \u0623\u0644\u0641 \u0639\u0645\u0644\u064A\u0629" }
+        { label: "\u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629", value: "4.172 \u062A\u0631\u064A\u0644\u064A\u0648\u0646 \u062C\u0646\u064A\u0647" },
+        { label: "\u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644", value: "9.1 \u0645\u0644\u064A\u0627\u0631 \u062C\u0646\u064A\u0647" },
+        { label: "\u0639\u062F\u062F \u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A", value: "215 \u0623\u0644\u0641 \u0639\u0645\u0644\u064A\u0629" }
       ],
-      tilesCap: "\u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0628\u0639\u062F \u0627\u0644\u0625\u063A\u0644\u0627\u0642. \u0642\u064A\u0645\u0629 \u0627\u0644\u062A\u062F\u0627\u0648\u0644 \u0644\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0642\u064A\u062F\u0629 \u062F\u0648\u0646 \u0627\u0644\u0635\u0641\u0642\u0627\u062A. \u0645\u0639 \u0627\u0644\u0635\u0641\u0642\u0627\u062A \u062A\u0628\u0644\u063A \u0646\u062D\u0648 19.8 \u0645\u0644\u064A\u0627\u0631 \u062C\u0646\u064A\u0647 (\u0627\u0644\u0628\u0648\u0631\u0635\u0629).",
+      tilesCap: "\u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0628\u0639\u062F \u0627\u0644\u0625\u063A\u0644\u0627\u0642. \u0627\u0644\u0642\u064A\u0645\u0629 \u0648\u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0644\u0644\u0623\u0633\u0647\u0645 \u0627\u0644\u0645\u0642\u064A\u062F\u0629 \u062F\u0648\u0646 \u0627\u0644\u0635\u0641\u0642\u0627\u062A. \u0627\u0631\u062A\u0641\u0639\u062A \u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0633\u0648\u0642\u064A\u0629 \u0631\u063A\u0645 \u0647\u0628\u0648\u0637 \u0627\u0644\u0645\u0624\u0634\u0631\u0627\u062A\u060C \u0648\u0641\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0627\u0644\u0635\u062D\u0627\u0641\u0629.",
       breadth: "\u0627\u062A\u0633\u0627\u0639 \u0627\u0644\u0633\u0648\u0642",
       breadthLabel: "\u0627\u0644\u0623\u0633\u0647\u0645 \u062D\u0633\u0628 \u0627\u0644\u0627\u062A\u062C\u0627\u0647",
       breadthChart: "\u0639\u062F\u062F \u0627\u0644\u0623\u0633\u0647\u0645",
@@ -13881,7 +13885,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       unit: "\u062C\u0646\u064A\u0647",
       gainChart: "\u0646\u0633\u0628\u0629 \u0627\u0644\u0627\u0631\u062A\u0641\u0627\u0639 \u0628\u0627\u0644\u0645\u0626\u0629",
       haltTitle: "\u062A\u0648\u0642\u0641 \u0645\u0624\u0642\u062A \u0639\u0646 \u0627\u0644\u062A\u062F\u0627\u0648\u0644",
-      halt: "\u0644\u0645 \u0646\u0624\u0643\u062F \u0645\u0646 \u0627\u0644\u0645\u0635\u0627\u062F\u0631 \u0627\u0644\u062A\u064A \u0631\u0627\u062C\u0639\u0646\u0627\u0647\u0627 \u0627\u0644\u064A\u0648\u0645 \u0623\u064A \u0625\u064A\u0642\u0627\u0641 \u0644\u0644\u062A\u062F\u0627\u0648\u0644 \u0639\u0644\u0649 \u0623\u0633\u0647\u0645.",
+      halt: "\u0623\u0641\u0627\u062F\u062A \u0627\u0644\u0635\u062D\u0627\u0641\u0629 (\u0643\u0627\u064A\u0631\u0648 24) \u0628\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u062A\u062F\u0627\u0648\u0644 10 \u062F\u0642\u0627\u0626\u0642 \u062E\u0644\u0627\u0644 \u0627\u0644\u062C\u0644\u0633\u0629 \u0639\u0644\u0649 6 \u0623\u0633\u0647\u0645 \u0644\u062A\u062C\u0627\u0648\u0632\u0647\u0627 \u0627\u0644\u062D\u062F\u0648\u062F \u0627\u0644\u0633\u0639\u0631\u064A\u0629: \u0645\u0648\u0628\u0643\u0648\u060C \u0643\u0631\u0633\u062A\u0645\u0627\u0631\u0643\u060C \u0641\u0631\u062A\u064A\u0643\u0627\u060C \u0627\u0644\u062F\u0648\u0644\u064A\u0629 \u0644\u0644\u0623\u0633\u0645\u062F\u0629 \u0648\u0627\u0644\u0643\u064A\u0645\u0627\u0648\u064A\u0627\u062A\u060C \u0647\u064A\u0628\u0643\u0648\u060C \u0627\u0644\u0642\u0646\u0627\u0629 \u0644\u0644\u062A\u0648\u0643\u064A\u0644\u0627\u062A \u0627\u0644\u0645\u0644\u0627\u062D\u064A\u0629. \u062A\u0642\u0631\u064A\u0631 \u0635\u062D\u0641\u064A \u0648\u0644\u064A\u0633 \u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629.",
       flows: "\u062A\u062F\u0641\u0642\u0627\u062A \u0627\u0644\u0645\u0633\u062A\u062B\u0645\u0631\u064A\u0646 \u063A\u064A\u0631 \u0645\u062F\u0631\u062C\u0629. \u0645\u0624\u0634\u0631\u0627\u062A \u0625\u064A\u062C\u064A \u0625\u0643\u0633 35 \u0648\u0627\u0644\u0634\u0631\u064A\u0639\u0629 \u0648\u062A\u0645\u064A\u0632 \u063A\u064A\u0631 \u0645\u0639\u0631\u0648\u0636\u0629 \u0627\u0644\u064A\u0648\u0645 \u0644\u0639\u062F\u0645 \u062A\u0623\u0643\u064A\u062F \u0625\u063A\u0644\u0627\u0642\u0647\u0627.",
       closing: "\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0645\u0646 \u0645\u0648\u0642\u0639 \u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0648\u062A\u0642\u0627\u0631\u064A\u0631 \u0635\u062D\u0641\u064A\u0629\u060C \u0648\u0627\u0644\u0627\u0641\u062A\u062A\u0627\u062D \u0648\u0623\u0639\u0644\u0649 \u0648\u0623\u062F\u0646\u0649 \u0633\u0639\u0631 \u0641\u064A \u0631\u0633\u0648\u0645 \u0627\u0644\u0645\u0624\u0634\u0631\u0627\u062A \u0645\u0646 Investing.com \u0648\u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0635\u0641\u062D\u0629 \u0645\u0624\u0634\u0631\u0627\u062A \u0627\u0644\u0628\u0648\u0631\u0635\u0629. \u0643\u0645\u0627 \u0641\u064A \u0625\u063A\u0644\u0627\u0642 ",
       src: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631: "
@@ -13889,14 +13893,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     en: {
       dir: "ltr",
       title: "EGX daily market summary",
-      intro: "The Egyptian Exchange closed higher, with the EGX30 at 51,439.54.",
+      intro: "The Egyptian Exchange closed lower, with the EGX30 at 51,108.51.",
       trend: "Trend over sessions",
       trendSub: "From the saved daily data",
       t30: "EGX30 (points)",
       t70: "EGX70 EW (points)",
       tcap: "Market cap (EGP bn)",
       tturn: "Turnover (EGP bn)",
-      trendNote: "EGX30 and EGX70: sessions 2 Aug to 1 Dec 2026, with daily open, high, low and close from Investing.com, matching the Egyptian Exchange index page on 1 Dec. Market cap and turnover: sessions 22 to 30 Nov, press-reported, and 1 Dec from the EGX website (listed stocks). Missing sessions are left out, never estimated.",
+      trendNote: "EGX30 and EGX70: sessions 2 Aug to 2 Dec 2026, with daily open, high, low and close from Investing.com, matching the Egyptian Exchange index page on 2 Dec. Market cap and turnover: sessions 22 to 30 Nov, press-reported, and 2 Dec from the EGX website (listed stocks). Missing sessions are left out, never estimated.",
       langLabel: "Language",
       display: "Display",
       modeLabel: "Mode",
@@ -13918,11 +13922,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       indicesChart: "Daily change, %",
       mkt: "Market activity",
       tiles: [
-        { label: "Market cap", value: "EGP 4.135 trillion" },
-        { label: "Turnover", value: "EGP 10.4 bn" },
-        { label: "Trades", value: "220,848" }
+        { label: "Market cap", value: "EGP 4.172 trillion" },
+        { label: "Turnover", value: "EGP 9.1 bn" },
+        { label: "Trades", value: "214,697" }
       ],
-      tilesCap: "From the EGX website after the close. Turnover is for listed stocks excluding deals; including deals it is about EGP 19.8 bn (EGX).",
+      tilesCap: "From the EGX website after the close. Turnover and trades are for listed stocks, excluding deals. Market cap rose even as the indices fell, per the EGX site and press.",
       breadth: "Market breadth",
       breadthLabel: "Stocks by direction",
       breadthChart: "Number of stocks",
@@ -13932,7 +13936,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       unit: "EGP",
       gainChart: "Gain, %",
       haltTitle: "Trading halts",
-      halt: "No trading halts were confirmed in the sources checked today.",
+      halt: "Press (Cairo 24) reported 10-minute intraday halts on 6 stocks for hitting price limits: Mopco, Creast Mark, Fertica, International Fertilizers and Chemicals, Hebco and Canal Shipping Agencies. Press report, not from the EGX site.",
       flows: "Investor flows are left out. EGX35-LV, Shariah and Tamayoz are not shown today: no confirmed close yet.",
       closing: "Figures come from the EGX website and press reports; the daily open, high and low in the index charts come from Investing.com and were checked against the EGX index page. As of the close on ",
       src: "Sources: "
@@ -13940,14 +13944,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     fr: {
       dir: "ltr",
       title: "R\xE9sum\xE9 quotidien de la Bourse \xE9gyptienne",
-      intro: "La Bourse \xE9gyptienne a cl\xF4tur\xE9 en hausse, l\u2019EGX30 \xE0 51 439,54.",
+      intro: "La Bourse \xE9gyptienne a cl\xF4tur\xE9 en baisse, l\u2019EGX30 \xE0 51 108,51.",
       trend: "Tendance sur les s\xE9ances",
       trendSub: "\xC0 partir des donn\xE9es quotidiennes enregistr\xE9es",
       t30: "EGX30 (points)",
       t70: "EGX70 EW (points)",
       tcap: "Capitalisation (Mds EGP)",
       tturn: "Volume d\u2019\xE9changes (Mds EGP)",
-      trendNote: "EGX30 et EGX70 : s\xE9ances du 2 ao\xFBt au 1er d\xE9c. 2026, avec ouverture, plus haut, plus bas et cl\xF4ture quotidiennes d\u2019Investing.com, conformes \xE0 la page indices de la Bourse \xE9gyptienne le 1er d\xE9c. Capitalisation et volume : s\xE9ances du 22 au 30 nov., issus de la presse, et le 1er d\xE9c. du site de l\u2019EGX (valeurs cot\xE9es). Les s\xE9ances manquantes sont omises, jamais estim\xE9es.",
+      trendNote: "EGX30 et EGX70 : s\xE9ances du 2 ao\xFBt au 2 d\xE9c. 2026, avec ouverture, plus haut, plus bas et cl\xF4ture quotidiennes d\u2019Investing.com, conformes \xE0 la page indices de la Bourse \xE9gyptienne le 2 d\xE9c. Capitalisation et volume : s\xE9ances du 22 au 30 nov., issus de la presse, et le 2 d\xE9c. du site de l\u2019EGX (valeurs cot\xE9es). Les s\xE9ances manquantes sont omises, jamais estim\xE9es.",
       langLabel: "Langue",
       display: "Affichage",
       modeLabel: "Mode",
@@ -13969,11 +13973,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       indicesChart: "Variation du jour, %",
       mkt: "Activit\xE9 du march\xE9",
       tiles: [
-        { label: "Capitalisation", value: "4 135 Mds EGP" },
-        { label: "Volume d\u2019\xE9changes", value: "10,4 Mds EGP" },
-        { label: "Transactions", value: "220 848" }
+        { label: "Capitalisation", value: "4 172 Mds EGP" },
+        { label: "Volume d\u2019\xE9changes", value: "9,1 Mds EGP" },
+        { label: "Transactions", value: "214 697" }
       ],
-      tilesCap: "Source : site de l\u2019EGX apr\xE8s la cl\xF4ture. Volume des valeurs cot\xE9es hors transactions n\xE9goci\xE9es ; avec elles, environ 19,8 Mds EGP (EGX).",
+      tilesCap: "Source : site de l\u2019EGX apr\xE8s la cl\xF4ture. Volume et transactions des valeurs cot\xE9es, hors transactions n\xE9goci\xE9es. La capitalisation a progress\xE9 malgr\xE9 la baisse des indices, selon l\u2019EGX et la presse.",
       breadth: "Largeur du march\xE9",
       breadthLabel: "Valeurs selon la tendance",
       breadthChart: "Nombre de valeurs",
@@ -13983,7 +13987,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       unit: "EGP",
       gainChart: "Hausse, %",
       haltTitle: "Suspensions de cotation",
-      halt: "Aucune suspension de cotation n\u2019a \xE9t\xE9 confirm\xE9e par les sources consult\xE9es aujourd\u2019hui.",
+      halt: "La presse (Cairo 24) a signal\xE9 en s\xE9ance des suspensions de 10 minutes sur 6 valeurs ayant atteint les limites de prix : Mopco, Creast Mark, Fertica, International Fertilizers and Chemicals, Hebco et Canal Shipping Agencies. Information de presse, pas du site de l\u2019EGX.",
       flows: "Les flux des investisseurs ne figurent pas. EGX35-LV, Charia et Tamayoz ne sont pas affich\xE9s aujourd\u2019hui : cl\xF4ture non confirm\xE9e.",
       closing: "Les chiffres viennent du site de l\u2019EGX et de la presse ; les ouvertures, plus hauts et plus bas des graphiques d\u2019indices viennent d\u2019Investing.com, recoup\xE9s avec la page indices de l\u2019EGX. \xC0 la cl\xF4ture du ",
       src: "Sources : "
